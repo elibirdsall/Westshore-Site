@@ -1197,3 +1197,22 @@ button.gallery-tile img { transition: transform 0.35s ease; }
   .call-cta { font-size: 0.88rem; padding: 14px 16px; letter-spacing: 0.02em; gap: 7px; }
   .call-cta-lg { font-size: 0.98rem; padding: 16px 18px; }
 }
+
+/* Grand Opening badge (hero) */
+.lp-event-badge {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 8px 16px;
+  border: 1px solid var(--orange);
+  background: rgba(242, 118, 30, 0.16);
+  color: #fff;
+  font-family: var(--font-mono), monospace;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.lp-hero-head .lp-event-badge + .eyebrow { display: flex; }
+@media (max-width: 520px) {
+  .lp-event-badge { font-size: 0.7rem; letter-spacing: 0.06em; padding: 7px 10px; }
+}
