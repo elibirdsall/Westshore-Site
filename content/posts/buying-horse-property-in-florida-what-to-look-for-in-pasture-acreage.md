@@ -116,6 +116,6 @@ Open pasture is ready to use right away, while wooded land needs clearing and se
 
 [Blue Springs Ranch](/blue-springs-ranch) is our community of 23 individually surveyed parcels, each roughly 10 to 17 acres, just outside Marianna in Jackson County. Some parcels are fully wooded. Others have wide-open pasture and level ground that's ideal for horses or a future ranch site, and many have both.
 
-Every parcel comes with road frontage, professionally surveyed boundaries, completed title work, and a warranty deed. The property is about a mile from Blue Springs Recreation Area and less than 10 minutes from Marianna. Parcels start at $89,900, and financing assistance is available.
+Every parcel comes with road frontage, professionally surveyed boundaries, completed title work, and a warranty deed. The property is about a mile from Blue Springs Recreation Area and less than 10 minutes from Marianna. Parcels start at $89,700, and financing assistance is available.
 
 If you're looking for horse property in Florida, [see the available parcels at Blue Springs Ranch](/blue-springs-ranch) or [contact our team](/#contact). We'll help you find a parcel with the pasture, shade, and space your horses need.

@@ -128,6 +128,6 @@ Yes. Land loans, seller financing, HELOCs, and even retirement account options c
 
 [Blue Springs Ranch](/blue-springs-ranch) is our community of 23 individually surveyed parcels of roughly 10 to 17 acres, just outside Marianna. Each parcel has road frontage, professionally surveyed boundaries, completed title work, and a warranty deed. Some are fully wooded, some are open pasture, and many have both.
 
-The property sits about a mile from the clear water of Blue Springs Recreation Area and less than 10 minutes from Marianna, with Panama City Beach and the rest of the Emerald Coast within an easy day trip. Parcels start at $89,900, and financing assistance is available.
+The property sits about a mile from the clear water of Blue Springs Recreation Area and less than 10 minutes from Marianna, with Panama City Beach and the rest of the Emerald Coast within an easy day trip. Parcels start at $89,700, and financing assistance is available.
 
 If you've been looking for land near the beach and coming up short, [see the available parcels at Blue Springs Ranch](/blue-springs-ranch), or [contact our team](/#contact) and we'll walk you through pricing, maps, and next steps.
